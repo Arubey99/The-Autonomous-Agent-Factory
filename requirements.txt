@@ -1,0 +1,6 @@
+google-generativeai
+pypdf
+chromadb
+python-dotenv
+flask
+flask-cors
